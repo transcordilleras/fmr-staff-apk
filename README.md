@@ -6,9 +6,11 @@ El código de la app vive en el repo privado `follow-my-race` (`staff-app/`). Es
 
 ## Descargar siempre la última versión
 
-[fmr-staff.apk](https://github.com/transcordilleras/fmr-staff-apk/releases/latest/download/fmr-staff.apk)
+[![QR descargar APK FMR Staff](./apk-download-qr.png)](https://github.com/transcordilleras/fmr-staff-apk/releases/latest/download/fmr-staff.apk)
 
-Ese enlace (`/releases/latest/download/fmr-staff.apk`) es estable: el QR del README de `staff-app` apunta aquí y **no hay que regenerarlo** al publicar una versión nueva.
+**Descarga directa:** [fmr-staff.apk](https://github.com/transcordilleras/fmr-staff-apk/releases/latest/download/fmr-staff.apk)
+
+El QR apunta a `/releases/latest/download/fmr-staff.apk`. No hay que regenerarlo al publicar una versión nueva: el asset del release tiene que llamarse `fmr-staff.apk`. La versión actual es [v1.0.2](https://github.com/transcordilleras/fmr-staff-apk/releases/tag/v1.0.2).
 
 ## Publicar una versión nueva
 
